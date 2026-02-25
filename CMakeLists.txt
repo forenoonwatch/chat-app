@@ -20,7 +20,7 @@ set_target_properties(mdchat PROPERTIES
 	FOLDER "MDChat"
 )
 
-target_link_libraries(mdchat PRIVATE RmlUi::RmlUi glfw libcurl_static wuffs)
+target_link_libraries(mdchat PRIVATE RmlUi::RmlUi glfw libcurl_static wuffs simdjson)
 
 set(RMLUI_BACKEND_PATH "${CMAKE_CURRENT_SOURCE_DIR}/third_party/RmlUi/Backends")
 

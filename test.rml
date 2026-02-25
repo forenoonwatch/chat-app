@@ -1,0 +1,75 @@
+<rml>
+	<head>
+		<title>Most Delicious Chat</title>
+		<style>
+			* {
+				font-family: "rmlui-debugger-font";
+				color: red;
+			}
+			body {
+				border: 1px green;
+				width: 100vw;
+				height: 100vh;
+			}
+			input {
+				border: 1px blue;
+				align-self: center;
+			}
+			#login {
+				border: 1px red;
+				display: flex;
+				flex-direction: column;
+				position: absolute;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+			}
+			tabset {
+				display: block;
+				border: 1px red;
+			}
+			tabs {
+				display: block;
+			}
+			tab {
+				display: inline-block;
+				border: 1px red;
+			}
+			panels {
+				display: block;
+			}
+			panel {
+				display: block;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="loginstatus">
+			Not logged in
+		</div>
+		<form id="login" onsubmit="submit_form">
+			<div>
+				Server:
+				<input type="text" name="server" value="matrix.org" />
+			</div>
+			<div>
+				Username: 
+				<input type="text" name="username" />
+			</div>
+			<div>
+				Password:
+				<input type="password" name="password" />
+			</div>
+			<input type="submit">Submit</input>
+		</form>
+		<tabset id="apitabs">
+			<tab>Create Room</tab>
+			<panel id="createroom">
+				<p>FIXME: createroom</p>
+			</panel>
+			<tab>Sync</tab>
+			<panel id="sync">
+			</panel>
+		</tabset>
+	</body>
+</rml>

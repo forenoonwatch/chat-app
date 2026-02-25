@@ -77,6 +77,11 @@ add_library(wuffs STATIC)
 target_sources(wuffs PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/wuffs.cpp")
 target_include_directories(wuffs PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/wuffs-mirror-release-c/release/c")
 
+# simdjson
+set(SIMDJSON_CXX_STANDARD 23 CACHE STRING "" FORCE)
+set(SIMDJSON_EXCEPTIONS OFF CACHE BOOL "" FORCE)
+add_subdirectory(simdjson)
+
 set_target_properties(update_mappings PROPERTIES FOLDER "${EXTERNAL_FOLDER}/GLFW")
 set_target_properties(glfw PROPERTIES FOLDER "${EXTERNAL_FOLDER}/GLFW")
 set_target_properties(freetype PROPERTIES FOLDER "${EXTERNAL_FOLDER}")
@@ -89,3 +94,4 @@ set_target_properties(libcurl_object PROPERTIES FOLDER "${EXTERNAL_FOLDER}/curl"
 set_target_properties(libcurl_static PROPERTIES FOLDER "${EXTERNAL_FOLDER}/curl")
 set_target_properties(curl-ca-bundle PROPERTIES FOLDER "${EXTERNAL_FOLDER}/curl")
 set_target_properties(curl-ca-firefox PROPERTIES FOLDER "${EXTERNAL_FOLDER}/curl")
+set_target_properties(simdjson PROPERTIES FOLDER "${EXTERNAL_FOLDER}")
