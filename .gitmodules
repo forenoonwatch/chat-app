@@ -1,0 +1,21 @@
+[submodule "third_party/RmlUi"]
+	path = third_party/RmlUi
+	url = https://github.com/mikke89/RmlUi
+[submodule "third_party/glfw"]
+	path = third_party/glfw
+	url = https://github.com/glfw/glfw
+[submodule "third_party/freetype"]
+	path = third_party/freetype
+	url = https://gitlab.freedesktop.org/freetype/freetype
+[submodule "third_party/simdjson"]
+	path = third_party/simdjson
+	url = https://github.com/simdjson/simdjson
+[submodule "third_party/curl"]
+	path = third_party/curl
+	url = https://github.com/curl/curl
+[submodule "third_party/wuffs-mirror-release-c"]
+	path = third_party/wuffs-mirror-release-c
+	url = https://github.com/google/wuffs-mirror-release-c
+[submodule "third_party/zlib"]
+	path = third_party/zlib
+	url = https://github.com/madler/zlib
